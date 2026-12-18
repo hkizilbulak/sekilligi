@@ -31,7 +31,13 @@ await page.waitForFunction('window.ready === true', null, { timeout: 60000 });
 const mode = process.argv[2];
 fs.writeFileSync(`out/sfx_${TAG}.json`, JSON.stringify(await page.evaluate(() => window.SFX)));
 const grab = async (t) => Buffer.from((await page.evaluate((t) => window.renderAt(t), t)).split(',')[1], 'base64');
-if (mode === 'stills') {
+if (mode === 'endseg') {
+  const fps = 30, dur = await page.evaluate(() => window.DURATION), f0 = Math.floor((dur - 2.45) * fps), n = Math.round(fps * dur);
+  fs.writeFileSync(`out/${TAG}_endseg.txt`, String(f0 / fps));
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', `out/${TAG}_endseg.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] });
+  for (let f = f0; f < n; f++) { const buf = await grab(f / fps); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); }
+  ff.stdin.end(); await new Promise((r) => ff.on('close', r));
+} else if (mode === 'stills') {
   for (const t of process.argv.slice(3).map(Number)) fs.writeFileSync(`out/${TAG}_${t}.jpg`, await grab(t));
 } else {
   const fps = 30, n = Math.round(fps * (await page.evaluate(() => window.DURATION)));

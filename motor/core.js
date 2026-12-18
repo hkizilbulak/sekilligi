@@ -558,7 +558,7 @@ function drawEndCard(t) {
   octx.fillStyle = '#fff'; octx.font = '46px "Archivo Black"'; octx.textAlign = 'center'; octx.textBaseline = 'middle'; octx.fillText('TAKİP ET', 0, 3);
   octx.restore();
   octx.save(); octx.globalAlpha = f * sm(seg(t, END_T + 0.5, END_T + 0.8));
-  drawWord('@sekilligi', 54, W / 2, H * 0.77, GOLD);
+  drawWord('@sekil.ligi', 54, W / 2, H * 0.77, GOLD);
   END_TEXT.forEach((tx, i) => drawWord(tx, 40, W / 2, H * 0.84 + i * 54, WHITE));
   octx.restore();
 }

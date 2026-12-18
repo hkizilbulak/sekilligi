@@ -1,33 +1,66 @@
 {
   "brand": "Şekil Ligi",
-  "handle": "sekilligi",
+  "handle": "sekil.ligi",
   "buffer": {
-    "organizationId": "DOLDURULACAK",
+    "organizationId": "6b250b6f3f06943c7fc98626",
     "channels": {
-      "youtube": "DOLDURULACAK",
-      "instagram": "DOLDURULACAK",
-      "tiktok": "DOLDURULACAK"
+      "youtube": "6b250cb6b77058c0400d8174",
+      "instagram": "6b250c75b77058c0400d7f3d",
+      "tiktok": "6b250ccab77058c0400d8214"
     },
     "kanal_basina_planli_sinir": 10
   },
-  "youtube": { "madeForKids": false, "categoryId": "24", "type": "short", "privacy": "public" },
+  "youtube": {
+    "madeForKids": false,
+    "categoryId": "24",
+    "type": "short",
+    "privacy": "public"
+  },
   "kurallar": {
     "baslangic": "2026-12-21",
     "gunde_bolum": 1,
     "en_erken_planlama_dk": 45,
-    "video_sure_sn": [40, 60],
+    "video_sure_sn": [
+      40,
+      60
+    ],
     "youtube_baslik_max": 100,
     "instagram_metin_max": 2200,
     "tiktok_metin_max": 2200
   },
   "schedule_istanbul": {
-    "weekday": { "youtube": "18:00", "instagram": "19:30", "tiktok": "21:00" },
-    "weekend": { "youtube": "12:00", "instagram": "13:30", "tiktok": "11:00" },
-    "tanitim": { "youtube": "11:00", "instagram": "12:00", "tiktok": "12:30" }
+    "weekday": {
+      "youtube": "18:00",
+      "instagram": "19:30",
+      "tiktok": "21:00"
+    },
+    "weekend": {
+      "youtube": "12:00",
+      "instagram": "13:30",
+      "tiktok": "11:00"
+    },
+    "tanitim": {
+      "youtube": "11:00",
+      "instagram": "12:00",
+      "tiktok": "12:30"
+    }
   },
   "hashtags": {
-    "brand": ["#şekilligi", "#sekilligi"],
-    "tr": ["#animasyon", "#oyun", "#yarışma", "#keşfet"],
-    "en": ["#animation", "#shapes", "#minigames", "#satisfying"]
+    "brand": [
+      "#şekilligi",
+      "#sekilligi"
+    ],
+    "tr": [
+      "#animasyon",
+      "#oyun",
+      "#yarışma",
+      "#keşfet"
+    ],
+    "en": [
+      "#animation",
+      "#shapes",
+      "#minigames",
+      "#satisfying"
+    ]
   }
 }
