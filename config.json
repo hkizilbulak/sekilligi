@@ -1,0 +1,33 @@
+{
+  "brand": "Şekil Ligi",
+  "handle": "sekilligi",
+  "buffer": {
+    "organizationId": "DOLDURULACAK",
+    "channels": {
+      "youtube": "DOLDURULACAK",
+      "instagram": "DOLDURULACAK",
+      "tiktok": "DOLDURULACAK"
+    },
+    "kanal_basina_planli_sinir": 10
+  },
+  "youtube": { "madeForKids": false, "categoryId": "24", "type": "short", "privacy": "public" },
+  "kurallar": {
+    "baslangic": "2026-12-21",
+    "gunde_bolum": 1,
+    "en_erken_planlama_dk": 45,
+    "video_sure_sn": [40, 60],
+    "youtube_baslik_max": 100,
+    "instagram_metin_max": 2200,
+    "tiktok_metin_max": 2200
+  },
+  "schedule_istanbul": {
+    "weekday": { "youtube": "18:00", "instagram": "19:30", "tiktok": "21:00" },
+    "weekend": { "youtube": "12:00", "instagram": "13:30", "tiktok": "11:00" },
+    "tanitim": { "youtube": "11:00", "instagram": "12:00", "tiktok": "12:30" }
+  },
+  "hashtags": {
+    "brand": ["#şekilligi", "#sekilligi"],
+    "tr": ["#animasyon", "#oyun", "#yarışma", "#keşfet"],
+    "en": ["#animation", "#shapes", "#minigames", "#satisfying"]
+  }
+}

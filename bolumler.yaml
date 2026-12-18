@@ -1,0 +1,123 @@
+# Şekil Ligi – bölüm listesi. Sıra = yayın sırası.
+# Tarihler yayin.py tarafından kurallardan hesaplanır (baslangic + sıra).
+# tanitim: true olan bölüm, ilk yayın günü ayrı saatlerde (schedule_istanbul.tanitim) paylaşılır.
+- id: tanitim
+  tanitim: true
+  dosya: videolar/00-tanitim.mp4
+  hafta: 1
+  oyun: Tanıtım
+  kanca_tr: "Küp mü, top mu? Şekil Ligi bu akşam başlıyor! 🟥🟢"
+  kanca_en: "Cube or ball? Shape League kicks off tonight!"
+  ozet_tr: "KÜPO ve TOMBİ sahnede! Her gün yeni bir oyun, her hafta yeni bir rakip. İlk maç bu akşam 18:00'de."
+- id: h1g1
+  dosya: videolar/h1g1-xox.mp4
+  hafta: 1
+  gun: 1
+  oyun: XOX
+  kanca_tr: "XOX'ta 5 set! Son kare her şeyi belirliyor… ❌⭕"
+  kanca_en: "5 sets of tic-tac-toe – the last square decides it all!"
+  ozet_tr: "Şekil Ligi'nin ilk maçı: KÜPO ve TOMBİ XOX'ta 5 set kapışıyor. Son sette tek bir kare kaldı…"
+- id: h1g2
+  dosya: videolar/h1g2-dort-tas.mp4
+  hafta: 1
+  gun: 2
+  oyun: Dört Taş
+  kanca_tr: "Dört Taş'ta rövanş! Tombi dünkü maçın acısını çıkarabilecek mi? 🔴🟢"
+  kanca_en: "Connect Four revenge – can Tombi bounce back?"
+  ozet_tr: "Dört Taş'ta 4 set. Her pul düşüşünde gerilim artıyor; çapraz mı, yatay mı?"
+- id: h1g3
+  dosya: videolar/h1g3-halat-cekme.mp4
+  hafta: 1
+  gun: 3
+  oyun: Halat Çekme
+  kanca_tr: "Halat Çekme: 2–2'den son çekiş! 💪"
+  kanca_en: "Tug of war, tied 2–2 – one final pull!"
+  ozet_tr: "Beş çekiş, iki güçlü rakip. Son sette halat bir o yana bir bu yana…"
+- id: h1g4
+  dosya: videolar/h1g4-tas-kagit-makas.mp4
+  hafta: 1
+  gun: 4
+  oyun: Taş-Kağıt-Makas
+  kanca_tr: "Üst üste üç kez makas! Bu nasıl düello? ✂️🪨📄"
+  kanca_en: "Scissors, scissors, scissors… the weirdest rock-paper-scissors duel!"
+  ozet_tr: "Taş-Kağıt-Makas'ta beraberlikler bitmek bilmiyor. Kim önce kırılacak?"
+- id: h1g5
+  dosya: videolar/h1g5-penalti.mp4
+  hafta: 1
+  gun: 5
+  oyun: Penaltı
+  kanca_tr: "Penaltı düellosu: Son atış her şeyi belirliyor ⚽"
+  kanca_en: "Penalty shootout – the last kick decides everything!"
+  ozet_tr: "Beşer penaltı, gol, kurtarış, direk… Son atışta nefesler tutuluyor."
+- id: h1g6
+  dosya: videolar/h1g6-bowling.mp4
+  hafta: 1
+  gun: 6
+  oyun: Bowling
+  kanca_tr: "Son lobut sallanıyor… Düşecek mi? 🎳"
+  kanca_en: "The last pin is wobbling… will it fall?"
+  ozet_tr: "Beş frame bowling. Son atışta tek bir lobut haftanın kaderini belirleyebilir."
+- id: h1g7
+  dosya: videolar/h1g7-buyuk-final.mp4
+  hafta: 1
+  gun: 7
+  oyun: Büyük Final
+  kanca_tr: "BÜYÜK FİNAL: 5 set, 5 farklı oyun, tek şampiyon! 🏆"
+  kanca_en: "GRAND FINAL: 5 sets, 5 games, one champion!"
+  ozet_tr: "Hafta 3–3 bitti, her şey finalde. XOX, Dört Taş, Halat, Taş-Kağıt-Makas ve penaltı… Haftanın birincisi kim?"
+- id: h2g1
+  dosya: videolar/h2g1-penalti.mp4
+  hafta: 2
+  gun: 1
+  oyun: Penaltı
+  kanca_tr: "Yeni rakip geldi: SİVRİ! İlk maç penaltı ⚽🔺"
+  kanca_en: "A new rival arrives: SİVRİ! First match – penalties."
+  ozet_tr: "Şampiyon TOMBİ'nin karşısında yeni rakip SİVRİ. 2. hafta penaltılarla açılıyor!"
+- id: h2g2
+  dosya: videolar/h2g2-xox.mp4
+  hafta: 2
+  gun: 2
+  oyun: XOX
+  kanca_tr: "Şampiyon Tombi, Sivri'ye karşı XOX'ta! ⭕🔺"
+  kanca_en: "Champion Tombi vs Sivri in tic-tac-toe!"
+  ozet_tr: "Üçgen taşlar ve halkalar karşı karşıya. Son set 9 hamle sürüyor…"
+- id: h2g3
+  dosya: videolar/h2g3-bowling.mp4
+  hafta: 2
+  gun: 3
+  oyun: Bowling
+  kanca_tr: "Bir lobut sallanıyor… düşerse berabere! 🎳"
+  kanca_en: "One pin wobbling – if it falls, it's a tie!"
+  ozet_tr: "Bowlingde 2–2. Son frame'de tek lobut sallanıyor ve bütün maç ona bağlı."
+- id: h2g4
+  dosya: videolar/h2g4-halat-cekme.mp4
+  hafta: 2
+  gun: 4
+  oyun: Halat Çekme
+  kanca_tr: "Sivri mi, Tombi mi? Halat gerildikçe geriliyor! 💪"
+  kanca_en: "Sivri or Tombi? The rope is at breaking point!"
+  ozet_tr: "Halat Çekme'de dört çekiş. Son çekiş uzun ve sert…"
+- id: h2g5
+  dosya: videolar/h2g5-dort-tas.mp4
+  hafta: 2
+  gun: 5
+  oyun: Dört Taş
+  kanca_tr: "Tombi için kazan ya da bitir! 5 set Dört Taş 🔴"
+  kanca_en: "Win or go home – 5 sets of Connect Four!"
+  ozet_tr: "Sivri haftada öne geçti. Tombi Dört Taş'ta tutunabilecek mi?"
+- id: h2g6
+  dosya: videolar/h2g6-tas-kagit-makas.mp4
+  hafta: 2
+  gun: 6
+  oyun: Taş-Kağıt-Makas
+  kanca_tr: "Son sette üç beraberlik üst üste! ✂️🪨📄"
+  kanca_en: "Three ties in a row in the final set!"
+  ozet_tr: "Taş-Kağıt-Makas'ta 5 set. Son sette kimse geri adım atmıyor."
+- id: h2g7
+  dosya: videolar/h2g7-buyuk-final.mp4
+  hafta: 2
+  gun: 7
+  oyun: Büyük Final
+  kanca_tr: "BÜYÜK FİNAL: Yeni şampiyon mu, eski şampiyon mu? 🏆"
+  kanca_en: "GRAND FINAL: new champion or old champion?"
+  ozet_tr: "Hafta yine 3–3. Beş oyunluk finalde kupa kimin olacak?"

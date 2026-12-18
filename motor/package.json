@@ -1,0 +1,10 @@
+{
+  "name": "sekilligi-motor",
+  "private": true,
+  "type": "module",
+  "description": "Şekil Ligi 3D video motoru (three.js + headless Chrome)",
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright": "^1.49.0"
+  }
+}
