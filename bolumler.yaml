@@ -3,6 +3,7 @@
 # tanitim: true olan bölüm, ilk yayın günü ayrı saatlerde (schedule_istanbul.tanitim) paylaşılır.
 - id: tanitim
   tanitim: true
+  platformlar: [instagram, tiktok]   # YouTube günde 1 paylaşıma izin veriyor; o gün bölüm 1 yayınlanır
   dosya: videolar/00-tanitim.mp4
   hafta: 1
   oyun: Tanıtım

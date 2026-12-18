@@ -29,6 +29,7 @@ python3 yayin.py durum        # episodes/log.md'yi günceller ve gösterir
 4. **En erken planlama:** şu andan 45 dk sonrasından önceki saatler planlanmaz.
 5. **Metinler:** YouTube başlığı ≤100 karakter, "Çocuklar için: HAYIR" (yorumlar açık), kategori Eğlence.
 6. **Spoiler yok:** başlık ve açıklamalar kazananı söylemez.
+7. **YouTube günde 1 paylaşım:** Buffer yeni kanallarda YouTube'a günde tek paylaşıma izin veriyor; tanıtım bu yüzden yalnızca Instagram ve TikTok'ta (`platformlar`). YouTube'da kanal fragmanı olarak elle eklenebilir.
 
 ### Günlük akış (zamanlanmış görev)
 Bkz. [GOREV.md](GOREV.md). Her gün: `siradaki` → videoyu Buffer'a yükle → paylaşımı oluştur → `isaretle` → commit.

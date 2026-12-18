@@ -191,7 +191,7 @@ def k_siradaki(a):
                     bekleyen[p] += 1
     isler = []
     for e in takvim(cfg):
-        for p in PLATFORMLAR:
+        for p in e['bolum'].get('platformlar', PLATFORMLAR):
             if p in d['gonderiler'].get(e['id'], {}) or (p, e['saatler'][p]) in mevcut:
                 continue
             z = e['saatler'][p]

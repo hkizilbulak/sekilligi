@@ -7,9 +7,11 @@ kural motoru boşalan yer kadarını doldurur; böylece takvim hep 10 gün ileri
 2. **Yayınlananları işaretle:** `yayin/durum.json` içinde zamanı geçmiş `planlandi` paylaşımlar için Buffer'da
    `list_posts` (status: sent / error) ile durumu kontrol et →
    `python3 yayin.py isaretle <id> <platform> <post_id> --durum yayinlandi` (ya da `hata`).
-3. **Sıradakiler:** `python3 yayin.py siradaki > isler.json`. Boşsa 6. adıma geç.
+3. **Sıradakiler:** Buffer'daki planlı paylaşımları `list_posts` (status: scheduled, first: 100) ile al, `buffer.json`'a yaz →
+   `python3 yayin.py siradaki --buffer buffer.json > isler.json`. Boşsa 6. adıma geç.
+   (Buffer kanal başına 10 planlı paylaşım sınırı ve YouTube'a günde 1 paylaşım sınırı uygular.)
 4. **Video (bölüm başına bir kez):** `asset` alanı boşsa
-   - `upload_asset` → `file: {name: <dosya adı>, size: <bayt>}` → dönen URL'ye
+   - `stat -c%s videolar/…mp4` ile tam boyutu al → `upload_asset` → `file: {name: <dosya adı>, size: <bayt>}` → dönen URL'ye
      `curl --fail-with-body -X PUT --data-binary "@videolar/…mp4" "<url>"`
    - `list_assets` ile `ready` olana kadar bekle → `python3 yayin.py isaretle <id> - --asset <ASSET_ID>`
    - Aynı asset üç platformda da kullanılır.
